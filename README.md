@@ -1,4 +1,4 @@
-Object Oriented Programming One (CS 6202)
+OBJECT ORIENTED PROGRAMMING ONE (CS 6202)
 
 **COURSE CONTENT**
 Writing Java Programs
